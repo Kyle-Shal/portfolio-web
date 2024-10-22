@@ -74,6 +74,17 @@ footer{
   margin-bottom: 50px;
 }
 
+.cover-photo {
+  border-radius: 20px;
+  box-shadow: 0px 10px 30px rgba(248, 244, 244, 0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cover-photo:hover {
+  transform: translateY(-10px); /* Makes the image "hover" up */
+  box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.8); /* Slightly stronger shadow on hover */
+}
+
 /* UI-KIT Modified Components */
 .uk-container{
   max-width: 1000px;
