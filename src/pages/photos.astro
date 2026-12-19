@@ -1,133 +1,98 @@
 ---
 import Layout from "../layouts/Layout.astro";
+
+const places = [
+  {
+    name: "Newfoundland",
+    index: "01",
+    description: "Where I studied computer engineering and spent years discovering coastlines, trails, small towns, and some of the friendliest people I’ve met.",
+    note: "St. John’s · East Coast Trail · Gros Morne",
+    map: "https://www.google.com/maps/d/u/0/embed?mid=1rapJXZUyP6IMCnubP-ywiU8SaSojaxw&ehbc=2E312F",
+  },
+  {
+    name: "Ontario",
+    index: "02",
+    description: "Home for my current chapter in Ottawa, with road trips and weekends across Toronto, Niagara, Kitchener, Cornwall, and more.",
+    note: "Ottawa · Toronto · Niagara Falls",
+    map: "https://www.google.com/maps/d/u/0/embed?mid=1x04fGOCcTqXDGUuKWOQt2aWd3Wj6ULw&ehbc=2E312F",
+  },
+  {
+    name: "Belize",
+    index: "03",
+    description: "The place I’m from: Caribbean coastline, Maya sites, rainforests, the world’s second-largest barrier reef, and home.",
+    note: "Belize District · Cayo · Islands",
+    map: "https://www.google.com/maps/d/u/0/embed?mid=1bvPedK0_bAxU3jER2oyVSDOpa8leSZ0&ehbc=2E312F",
+  },
+];
 ---
 
-<Layout title="Photos">
-		<div class="uk-section uk-section-secondary uk-light uk-padding-remove-bottom" >
-			<div class="uk-container" data-uk-parallax="y: 0,50; easing:0; opacity:0.2">
-				<div class="tt-norms" data-uk-scrollspy="cls: uk-animation-slide-right-medium; target: > *; delay: 150">
-					<h1 class="uk-text-primary uk-margin-small-bottom tt-norms-bold" style="font-size: 70px;">Photos 📷</h1>
-					<h3 class="uk-margin-remove-top tt-norms">Navigate the maps below to see some of the places I've been!</h3> <br>
-				</div>
-			</div>
-		</div>
-		<div class="uk-section uk-section-secondary uk-padding-remove-top uk-padding-remove-bottom">
-			<div class="uk-container tt-norms" >
-				<div style="font-size: 18px;">
-					<div>
-						<p> <div uk-spinner></div> <strong>🚧 WIP: </strong>In addition to the various places I've travelled, the goal is to host more images including a gallery of hiking, landscape photography, cool architecture and even what my home looks like. I also have much more photos to geotag!</p>
-					</div>
-				</div>
-				<!-- arrow here -->
-			</div>
-		</div>
-		<section class="uk-section uk-section-secondary uk-light">
-			<div class="uk-container">
-				<h1 class="uk-text-center tt-norms-bold" style="font-size: 30px;">Places I've Been!</h1>
-				<div class="uk-section uk-section-small uk-padding-remove-top">
-					<ul class="uk-subnav uk-subnav-pill uk-flex uk-flex-center " data-uk-switcher="connect: .uk-switcher; animation: uk-animation-fade">
-						<li><a class="uk-border-pill" href="#">Newfoundland</a></li>
-						<li><a class="uk-border-pill" href="#">Ontario</a></li>
-						<!-- <li><a class="uk-border-pill" href="#">Mexico</a></li> -->
-						<li><a class="uk-border-pill" href="#">Belize</a></li>
-					</ul>
-				</div>
+<Layout title="Travel" current="photos" description="A visual map of places Kyle Shal has explored in Newfoundland, Ontario, and Belize.">
+  <section class="page-hero">
+    <div class="shell">
+      <span class="eyebrow">Travel notes</span>
+      <h1 class="page-title">Places that<br />stay with me.</h1>
+      <p class="page-lede">
+        A small, evolving record of places I’ve explored—from the rocky edges of
+        Newfoundland to the Caribbean coastline of Belize.
+      </p>
+    </div>
+  </section>
 
-				<ul class="uk-switcher uk-margin tt-norms">
-					<li>
-						<div class="uk-grid uk-flex-middle" data-uk-grid data-uk-scrollspy="target: > div; cls: uk-animation-slide-left-medium">
-							<div class="uk-width-2-3@m">
-								<iframe src="https://www.google.com/maps/d/u/0/embed?mid=1rapJXZUyP6IMCnubP-ywiU8SaSojaxw&ehbc=2E312F" width="100%" height="480"></iframe>
-							</div>
-							<div class="uk-width-1-3@m" data-uk-scrollspy-class="uk-animation-slide-right-medium">
-								<h2 class="uk-margin-small-top">NEWFOUNDLAND</h2>
-								<p class="subtitle-text">
-									I love Newfoundland! I came here in 2019 to start my Computer Engineering journey at the Memorial University of Newfoundland. I have been living here since :)</p>
-								<div class="">
-									<div>
-										<h4>The People</h4>
-										<p>This province hosts some of the friendliest people I have ever met. It is filled with locals as well as travellers from various parts of the world.</p>
-									</div>
-									<div>
-										<h4>Fun Facts</h4>
-										<p>Newfoundland and Labrador form the most easterly province of Canada, and hosts the easternmost point of North America.										</p>
-										<p>The RMS Titanic, on its maiden voyage, struck an iceberg about 600 kilometres off the coast of Newfoundland.</p>
-									</div>
-								</div>
-							</div>
-						</div>
-					</li>
-					<li>
-						<div class="uk-grid uk-flex-middle" data-uk-grid data-uk-scrollspy="target: > div; cls: uk-animation-slide-left-medium">
-							<div class="uk-width-2-3@m">
-								<iframe src="https://www.google.com/maps/d/u/0/embed?mid=1x04fGOCcTqXDGUuKWOQt2aWd3Wj6ULw&ehbc=2E312F" width="100%" height="480"></iframe>
-							</div>
-							<div class="uk-width-1-3@m" data-uk-scrollspy-class="uk-animation-slide-right-medium">
-								<h2 class="uk-margin-small-top">ONTARIO</h2>
-								<p class="subtitle-text">
-									The city of Toronto is and overflowing with life and is my favorite city in Ontario! My first time in Toronto was after I had a 3-day road trip from Newfoundland.</p>
-								<div>
-									<div>
-										<h4>Cities I've Visited</h4>
-										<p>Some of the cities in Ontario that I've seen include Toronto, Ottawa, Mississauga, Kitchener, Cornwall and, of course, Niagara Falls.</p>
-									</div>
-									<div>
-										<h4>Fun Fact</h4>
-										<p>The CN Tower in Toronto, Canada, is North America's tallest free-standing structure and was once the tallest in the world.</p>
-									</div>
-								</div>
-							</div>
-						</div>
-					</li>
-					<!-- <li>
-						<div class="uk-grid uk-flex-middle" data-uk-grid data-uk-scrollspy="target: > div; cls: uk-animation-slide-left-medium">
-							<div class="uk-width-2-3@m">
-								<iframe src="https://www.google.com/maps/d/u/0/embed?mid=13Z8p0j097DXq_psxl3uFknwz2mnJj8Y&ehbc=2E312F" width="100%" height="480"></iframe>
-							</div>
-							<div class="uk-width-1-3@m" data-uk-scrollspy-class="uk-animation-slide-right-medium">
-								<h2 class="uk-margin-small-top">MEXICO</h2>
-								<p class="subtitle-text">
-									Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa.</p>
-								<div>
-									<div>
-										<h4>A Part Of My Culture</h4>
-										<p>Quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?  <a href="#" target="_blank">Learn more.</a></p>
-									</div>
-									<div>
-										<h4>Fun Facts</h4>
-										<p>Vector data in plain text, useable directly over the web or locally. <a href="#">Learn more.</a></p>
-									</div>
-								</div>
-							</div>
-						</div>
-					</li> -->
-					<li>
-						<div class="uk-grid uk-child-width-1-2@l uk-flex-middle" data-uk-grid data-uk-scrollspy="target: > div; cls: uk-animation-slide-left-medium">
-							<div class="uk-width-2-3@m">
-								<iframe src="https://www.google.com/maps/d/u/0/embed?mid=1bvPedK0_bAxU3jER2oyVSDOpa8leSZ0&ehbc=2E312F" width="100%" height="480"></iframe>							
-							</div>
-							<div class="uk-width-1-3@m" data-uk-scrollspy-class="uk-animation-slide-right-medium">
-								<h2 class="uk-margin-small-top">BELIZE</h2>
-								<p class="subtitle-text">
-									This is my home country!</p>
-								<div>
-									<div>
-										<h4>My Home!</h4>
-										<p>Land of the sand and sea, and the coconut trees!</p>
-									</div>
-									<div>
-										<h4>Fun Facts</h4>
-										<p>Apart from being my home, Belize is home to the second largest barrier reef in the world!</p>
-									</div>
-								</div>
-							</div>
-						</div>
-					</li>
-				</ul>
-				<div class=" uk-position-medium uk-position-z-index uk-text-center">
-					<a data-uk-icon="icon: arrow-right; ratio: 2" style="font-size: 18px; margin-top:4rem; margin-bottom: 3rem;" href="/"> Go back home</a>
-				</div>
-			</div>
-		</section>
-		
+  <section class="section places-section">
+    <div class="shell">
+      <div class="places-list">
+        {places.map((place, index) => (
+          <details open={index === 0}>
+            <summary>
+              <span class="place-index">{place.index}</span>
+              <span class="place-name">{place.name}</span>
+              <span class="place-toggle" aria-hidden="true">+</span>
+            </summary>
+            <div class="place-content">
+              <div class="place-copy">
+                <p>{place.description}</p>
+                <span>{place.note}</span>
+              </div>
+              <div class="map-wrap">
+                <iframe src={place.map} title={`Map of places Kyle has visited in ${place.name}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section travel-note">
+    <div class="shell">
+      <span class="eyebrow">Always adding to the map</span>
+      <p>Travel is one of the best ways I know to reset perspective, pay attention, and remember that there is always more to learn.</p>
+    </div>
+  </section>
 </Layout>
+
+<style>
+  .places-section { background: var(--ink); color: var(--paper); }
+  .places-list { border-top: 1px solid #4b4e47; }
+  details { border-bottom: 1px solid #4b4e47; }
+  summary { min-height: 150px; display: grid; grid-template-columns: 80px 1fr auto; align-items: center; gap: 1.5rem; cursor: pointer; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  .place-index { color: var(--green); font-size: .72rem; }
+  .place-name { font-size: clamp(2.5rem, 7vw, 6rem); font-weight: 600; line-height: 1; letter-spacing: -.055em; }
+  .place-toggle { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #555850; border-radius: 50%; font-size: 1.5rem; transition: transform 200ms ease, background 200ms ease; }
+  details[open] .place-toggle { background: var(--green); color: var(--ink); transform: rotate(45deg); }
+  .place-content { display: grid; grid-template-columns: .55fr 1.45fr; gap: 4rem; padding: 1rem 0 3rem 6rem; }
+  .place-copy { max-width: 380px; color: #bfc1bb; }
+  .place-copy span { display: block; margin-top: 2rem; color: var(--green); font-size: .7rem; letter-spacing: .08em; text-transform: uppercase; }
+  .map-wrap { overflow: hidden; border-radius: var(--radius); background: #2c2f2a; }
+  iframe { display: block; width: 100%; height: 500px; border: 0; }
+  .travel-note p { max-width: 900px; margin: 1rem 0 0; font-size: clamp(2.2rem, 5vw, 4.5rem); line-height: 1.12; letter-spacing: -.05em; }
+  @media (max-width: 780px) {
+    details { overflow: hidden; }
+    summary { min-height: 120px; grid-template-columns: 24px minmax(0, 1fr) 40px; gap: .4rem; }
+    .place-name { font-size: clamp(1.65rem, 8vw, 2.6rem); }
+    .place-toggle { width: 40px; height: 40px; margin-right: .35rem; }
+    .place-content { grid-template-columns: 1fr; gap: 2rem; padding: 0 0 2rem; }
+    iframe { height: 380px; }
+  }
+</style>
